@@ -1,4 +1,4 @@
-### ** Welcome to the team-Gaegwacheonseon wiki!**
+### Welcome to the team-Gaegwacheonseon wiki!
 
 ## 1. Project Introduction
 본 프로젝트는 오픈소스 소프트웨어에 대한 깊이 있는 이해를 목표로 하며,
