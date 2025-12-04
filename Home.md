@@ -1,5 +1,6 @@
-Welcome to the team-Gaegwacheonseon wiki!
-1. Project Introduction
+**# Welcome to the team-Gaegwacheonseon wiki!**
+
+## 1. Project Introduction
 본 프로젝트는 오픈소스 소프트웨어에 대한 깊이 있는 이해를 목표로 하며,
 OSS의 개요·역사·대표 사례·라이선스 체계를 명료하게 정리함으로써
 소프트웨어 생태계에서 오픈소스가 지닌 의의와 가치를 탐구합니다.
