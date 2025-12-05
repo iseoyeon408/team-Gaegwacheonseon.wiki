@@ -10,10 +10,13 @@ _다음은 본 저장소에 정리된 문서들의 주요 구성입니다._
 
 OSS_Overview.md
 오픈소스 소프트웨어의 기본 개념, 특징, 의의에 대한 설명
+
 History_of_OSS.md
 오픈소스의 탄생 배경과 시대별 발전 과정
+
 Major_OSS_Projects.md
 대표적 오픈소스 프로젝트 사례 정리
+
 OSS_Licenses.md
 GPL, MIT, Apache 등 주요 OSS 라이선스 체계 분석
 
